@@ -107,9 +107,10 @@ SUBDOMAIN=${SUBDOMAIN}
 FULL_DOMAIN=${FULL_DOMAIN}
 SSL_EMAIL=${EMAIL}
 
-# AI API Keys (you'll need to set these)
+# AI API Keys (set at least one)
 ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-your_claude_api_key_here}
 OPENAI_API_KEY=${OPENAI_API_KEY:-your_openai_api_key_here}
+OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-your_openrouter_api_key_here}
 
 # ComfyUI Integration
 COMFY_API_URL=${COMFY_API_URL:-http://localhost:8188}
@@ -145,6 +146,10 @@ EOF
     
     if [[ "${OPENAI_API_KEY:-your_openai_api_key_here}" == "your_openai_api_key_here" ]]; then
         log_warning "Don't forget to set your OPENAI_API_KEY in .env"
+    fi
+
+    if [[ "${OPENROUTER_API_KEY:-your_openrouter_api_key_here}" == "your_openrouter_api_key_here" ]]; then
+        log_warning "Don't forget to set your OPENROUTER_API_KEY in .env"
     fi
 }
 
@@ -319,6 +324,7 @@ services:
       - REDIS_URL=redis://redis:6379
       - ANTHROPIC_API_KEY=\${ANTHROPIC_API_KEY}
       - OPENAI_API_KEY=\${OPENAI_API_KEY}
+      - OPENROUTER_API_KEY=\${OPENROUTER_API_KEY}
       - COMFY_API_URL=\${COMFY_API_URL}
       - SECRET_KEY=\${SECRET_KEY}
       - DEBUG=false
@@ -369,6 +375,7 @@ services:
       - REDIS_URL=redis://redis:6379
       - ANTHROPIC_API_KEY=\${ANTHROPIC_API_KEY}
       - OPENAI_API_KEY=\${OPENAI_API_KEY}
+      - OPENROUTER_API_KEY=\${OPENROUTER_API_KEY}
       - LOG_LEVEL=INFO
     depends_on:
       - postgres

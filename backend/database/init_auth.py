@@ -49,7 +49,7 @@ def init_auth_system():
                         username=dev_username,
                         full_name=dev_full_name,
                         password=dev_password,
-                        roles=["user"]
+                        roles=["user", "admin"]
                     )
                     dev_user.is_verified = True
                     db.commit()
@@ -78,6 +78,15 @@ def init_auth_system():
                     if not dev_user.is_verified:
                         dev_user.is_verified = True
                         updated = True
+
+                    existing_role_names = {role.name for role in dev_user.roles}
+                    for role_name in ["user", "admin"]:
+                        if role_name in existing_role_names:
+                            continue
+                        role = role_crud.get_by_name(role_name)
+                        if role:
+                            dev_user.roles.append(role)
+                            updated = True
 
                     if updated:
                         db.commit()

@@ -39,7 +39,7 @@
 4. **Configure API keys**
    ```bash
    nano .env
-   # Add your ANTHROPIC_API_KEY and OPENAI_API_KEY
+   # Add at least one of ANTHROPIC_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY
    ```
 
 5. **Start the system**

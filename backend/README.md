@@ -23,7 +23,7 @@ python main.py
 - **FastAPI Server**: RESTful API and WebSocket endpoints
 - **Agent System**: Autonomous AI workers for idea processing
 - **Database Layer**: PostgreSQL for persistence, Redis for real-time
-- **AI Integration**: Claude, GPT, and local model connections
+- **AI Integration**: Claude, GPT, OpenRouter, and local model connections
 
 ### Agent Network
 
@@ -53,6 +53,7 @@ WS   /api/ws              - Real-time updates
 # AI API Keys
 ANTHROPIC_API_KEY=your_claude_key
 OPENAI_API_KEY=your_gpt_key
+OPENROUTER_API_KEY=your_openrouter_key
 
 # Database
 DATABASE_URL=postgresql://user:pass@localhost/dreamcatcher

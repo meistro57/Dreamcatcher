@@ -50,7 +50,7 @@ append_if_missing "REDIS_URL" "redis://redis:6379"
 append_if_missing "ENVIRONMENT" "development"
 append_if_missing "DEBUG" "true"
 
-if grep -q '^ANTHROPIC_API_KEY=your_' "${ENV_FILE}" || grep -q '^OPENAI_API_KEY=your_' "${ENV_FILE}"; then
+if grep -q '^ANTHROPIC_API_KEY=your_' "${ENV_FILE}" || grep -q '^OPENAI_API_KEY=your_' "${ENV_FILE}" || grep -q '^OPENROUTER_API_KEY=your_' "${ENV_FILE}"; then
   echo "Warning: API keys are placeholders in .env; AI features will fail until you set real keys."
 fi
 

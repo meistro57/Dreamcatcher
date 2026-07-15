@@ -6,7 +6,7 @@ This guide helps you run Dreamcatcher locally without any domain configuration o
 
 - **Docker** and **Docker Compose** installed
 - **Git** for cloning the repository
-- **API Keys** from Anthropic and OpenAI (required for AI features)
+- **API Key** from Anthropic, OpenAI, or OpenRouter (at least one required for AI features)
 
 ## Quick Start
 

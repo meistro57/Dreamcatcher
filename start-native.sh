@@ -20,7 +20,7 @@ if [ ! -f .env ]; then
         exit 1
     fi
     echo "⚠️  Please edit .env file and add your API keys before continuing!"
-    echo "   Required: ANTHROPIC_API_KEY and OPENAI_API_KEY"
+    echo "   Required: at least one of ANTHROPIC_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY"
     echo ""
     read -p "Press Enter after you've updated the .env file..."
 fi

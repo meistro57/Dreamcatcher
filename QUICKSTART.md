@@ -39,14 +39,16 @@ npm run dev &
 
 ## 🔑 API Keys Required
 
-You'll need API keys from:
+You'll need at least one API key from:
 - **Anthropic**: https://console.anthropic.com/
 - **OpenAI**: https://platform.openai.com/api-keys
+- **OpenRouter**: https://openrouter.ai/keys
 
 Add them to `.env` file:
 ```env
 ANTHROPIC_API_KEY=your_anthropic_api_key_here
 OPENAI_API_KEY=your_openai_api_key_here
+OPENROUTER_API_KEY=your_openrouter_api_key_here
 ```
 
 ## 🌐 Access Points

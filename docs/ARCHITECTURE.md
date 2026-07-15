@@ -243,6 +243,12 @@ nginx (reverse proxy)
 - Fallback processing capabilities
 - Cost optimization strategies
 
+### OpenRouter Integration
+- Unified access to additional providers/models
+- Dynamic model catalog support for `openrouter/*`
+- Fallback routing when direct providers are unavailable
+- Centralized key management via `OPENROUTER_API_KEY`
+
 ### ComfyUI Integration
 - Local image generation
 - Workflow automation
@@ -347,6 +353,7 @@ SECRET_KEY=your-secret-key
 # AI APIs
 ANTHROPIC_API_KEY=your-claude-key
 OPENAI_API_KEY=your-openai-key
+OPENROUTER_API_KEY=your-openrouter-key
 COMFY_API_URL=http://localhost:8188
 
 # Domain Setup
